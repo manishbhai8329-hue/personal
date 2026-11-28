@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08130f">
+  <meta name="description" content="Intraday Bulls shares stock market education and financial awareness in Telugu and English.">
+  <title>Intraday Bulls | Market Education</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1039701072505157');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1039701072505157&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08130f;
+      --panel: #102019;
+      --text: #f1f7ef;
+      --muted: #aebdb0;
+      --green: #baf278;
+      --mint: #64d7a0;
+      --line: rgba(226, 245, 225, .15);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100svh;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 90% 12%, rgba(100, 215, 160, .13), transparent 34%),
+        radial-gradient(ellipse at 5% 90%, rgba(186, 242, 120, .09), transparent 30%),
+        linear-gradient(150deg, #0b1711, var(--bg) 68%);
+      font-family: system-ui, -apple-system, "Noto Sans Telugu", "Nirmala UI",
+        "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: min(100%, 500px);
+      min-height: 100svh;
+      margin: auto;
+      padding: max(16px, env(safe-area-inset-top)) 22px max(12px, env(safe-area-inset-bottom));
+      overflow: hidden;
+    }
+
+    .page::before,
+    .page::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 1px;
+      height: 116px;
+      top: 38%;
+      border-radius: 2px;
+      opacity: .26;
+      background: linear-gradient(transparent, var(--mint), transparent);
+      transform: rotate(35deg);
+    }
+
+    .page::before { right: 20%; }
+    .page::after { right: 13%; height: 76px; top: 43%; opacity: .18; }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .logo-ring {
+      flex: 0 0 46px;
+      width: 46px;
+      height: 46px;
+      padding: 2px;
+      overflow: hidden;
+      border: 1px solid rgba(186, 242, 120, .75);
+      border-radius: 50%;
+      background: linear-gradient(140deg, var(--green), var(--mint));
+      box-shadow: 0 0 20px rgba(130, 225, 151, .18);
+    }
+
+    .logo {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #17261b;
+    }
+
+    .brand-name {
+      font-size: 14px;
+      font-weight: 850;
+      letter-spacing: .02em;
+    }
+
+    .brand-sub {
+      margin-top: 2px;
+      color: #9eafa1;
+      font-size: 9px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .language {
+      flex: 0 0 auto;
+      padding: 6px 9px;
+      border: 1px solid rgba(186, 242, 120, .27);
+      border-radius: 999px;
+      color: var(--green);
+      font-size: 9px;
+      font-weight: 800;
+    }
+
+    .hero {
+      width: 100%;
+      padding: clamp(20px, 4.5vh, 38px) 0 16px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--green);
+      font-size: 9px;
+      font-weight: 850;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 10vw, 48px);
+      line-height: 1.02;
+      letter-spacing: -.055em;
+    }
+
+    h1 span { color: var(--green); }
+
+    .telugu {
+      margin: 12px auto 0;
+      color: #d6e1d6;
+      font-size: 14px;
+      font-weight: 650;
+      line-height: 1.65;
+    }
+
+    .support {
+      max-width: 370px;
+      margin: 6px auto 0;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin: 19px 0 0;
+      text-align: left;
+    }
+
+    .topic {
+      min-height: 54px;
+      padding: 9px 8px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: rgba(255, 255, 255, .035);
+    }
+
+    .topic b {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--green);
+      font-size: 8px;
+      letter-spacing: .1em;
+    }
+
+    .topic span {
+      color: #d6e1d6;
+      font-size: 9px;
+      line-height: 1.3;
+    }
+
+    .join-area { padding: 8px 0 10px; }
+
+    .cta {
+      display: flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px;
+      border: 1px solid #d7ff9c;
+      border-radius: 14px;
+      color: #10200f;
+      background: linear-gradient(105deg, #d5fb94, #aee96a);
+      box-shadow: 0 8px 24px rgba(151, 224, 104, .18);
+      font-size: 12px;
+      font-weight: 900;
+      text-align: center;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .cta:active { transform: scale(.99); }
+
+    .cta svg {
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+    }
+
+    .timer {
+      min-height: 17px;
+      margin: 8px 0 0;
+      color: #a6b8a9;
+      font-size: 10px;
+      text-align: center;
+    }
+
+    .disclaimer {
+      max-width: 420px;
+      margin: 8px auto 0;
+      color: #96a799;
+      font-size: 9px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .legal {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+
+    details { position: relative; }
+
+    summary {
+      color: #b9c8bb;
+      cursor: pointer;
+      font-size: 9px;
+      list-style: none;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    .legal-copy {
+      position: fixed;
+      z-index: 4;
+      inset: auto 14px 14px;
+      max-height: 65svh;
+      overflow: auto;
+      padding: 16px;
+      border: 1px solid rgba(186, 242, 120, .3);
+      border-radius: 15px;
+      color: #d7e2d7;
+      background: #132119;
+      box-shadow: 0 15px 45px rgba(0,0,0,.55);
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    .legal-copy h2 {
+      margin: 0 0 8px;
+      color: var(--green);
+      font-size: 15px;
+    }
+
+    .legal-copy p { margin: 0 0 8px; }
+
+    @media (min-width: 501px) {
+      .legal-copy { left: 50%; right: auto; width: min(470px, calc(100vw - 28px)); transform: translateX(-50%); }
+    }
+
+    @media (max-height: 680px) {
+      .page { padding-top: max(10px, env(safe-area-inset-top)); }
+      .hero { padding-top: 15px; padding-bottom: 8px; }
+      .topics { margin-top: 12px; }
+      .join-area { padding-top: 4px; padding-bottom: 6px; }
+      .disclaimer { margin-top: 5px; }
+      .logo-ring { width: 40px; height: 40px; flex-basis: 40px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-ring">
+          <img class="logo" src="https://github.com/manishbhai8329-hue/intradyimage/releases/download/yk/intra.jpg" alt="Intraday Bulls logo"
+            onerror="this.style.display='none';this.parentElement.textContent='IB';this.parentElement.style.display='grid';this.parentElement.style.placeItems='center';this.parentElement.style.color='#baf278';this.parentElement.style.fontWeight='900';">
+        </div>
+        <div>
+          <div class="brand-name">Intraday Bulls</div>
+          <div class="brand-sub">Market Learning Community</div>
+        </div>
+      </div>
+      <span class="language">తెలుగు + English</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">Stock Market Education</p>
+      <h1>Learn the market<br><span>step by step.</span></h1>
+
+      <p class="telugu" lang="te">
+        మార్కెట్ ప్రాథమికాలు మరియు చార్ట్ రీడింగ్‌ను సులభంగా నేర్చుకోండి.
+      </p>
+      <p class="support">
+        General educational content about market concepts, chart-reading basics
+        and financial awareness. తెలుగు + English learners కోసం.
+      </p>
+
+      <div class="topics" aria-label="Educational topics">
+        <div class="topic"><b>01 / BASICS</b><span>Market concepts</span></div>
+        <div class="topic"><b>02 / CHARTS</b><span>Chart-reading basics</span></div>
+        <div class="topic"><b>03 / AWARENESS</b><span>Risk understanding</span></div>
+      </div>
+    </section>
+
+    <section class="join-area" aria-label="Join Telegram">
+      <a class="cta" id="joinBtn"
+         href="https://t.me/+6xfFhDVEoK4yYjk1"
+         target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21.7 3.3a1.3 1.3 0 0 0-1.35-.2L2.2 10.2a1.2 1.2 0 0 0 .08 2.28l4.7 1.55 1.55 4.7a1.2 1.2 0 0 0 2.28.08L20.9 4.65a1.3 1.3 0 0 0 .8-1.35ZM9.2 13.3l7.05-6.05-5.85 7.25-.32 2.58-1.1-3.34-3.34-1.1 2.56-.34Z"/>
+        </svg>
+        <span>FREE TELEGRAM CHANNEL లో JOIN అవ్వండి</span>
+      </a>
+
+      <p class="timer" id="timer" aria-live="polite">
+        Telegram 5 seconds లో open అవుతుంది
+      </p>
+
+      <p class="disclaimer">
+        Educational content only; not personalized investment advice.
+        Stock market participation involves risk, including possible loss.
+      </p>
+    </section>
+
+    <footer>
+      <nav class="legal" aria-label="Legal information">
+        <details class="legal-detail">
+          <summary>Disclaimer</summary>
+          <div class="legal-copy">
+            <h2>Disclaimer</h2>
+            <p>Intraday Bulls provides general educational material about market concepts and financial awareness. It is not personalized investment advice or a recommendation to buy, sell or hold any security.</p>
+            <p>Markets involve risk, including possible loss of capital. Examples and educational content do not guarantee results. Make independent, informed decisions.</p>
+          </div>
+        </details>
+
+        <details class="legal-detail">
+          <summary>Privacy Policy</summary>
+          <div class="legal-copy">
+            <h2>Privacy Policy</h2>
+            <p>This page does not ask you to submit your name, phone number or email. Meta Pixel may receive information about page visits, browser or device activity, and interactions to measure advertising performance, subject to Meta’s terms and your settings.</p>
+            <p>When you choose the Telegram link, Telegram may process information under its own privacy policy and terms.</p>
+          </div>
+        </details>
+
+        <details class="legal-detail">
+          <summary>Terms</summary>
+          <div class="legal-copy">
+            <h2>Terms of Use</h2>
+            <p>Use this page and its linked educational community for lawful, personal learning. You are responsible for checking information and making your own decisions.</p>
+            <p>Telegram is an independent service. Its availability and policies are outside this page’s control, and its own terms apply when you use it.</p>
+          </div>
+        </details>
+      </nav>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var telegramUrl = "https://t.me/+6xfFhDVEoK4yYjk1";
+      var secondsLeft = 5;
+      var timer = document.getElementById("timer");
+      var joinBtn = document.getElementById("joinBtn");
+      var countdown;
+
+      // Subscribe fires only when the CTA is clicked.
+      joinBtn.addEventListener("click", function () {
+        window.clearInterval(countdown);
+        if (typeof window.fbq === "function") {
+          window.fbq("track", "Subscribe");
+        }
+      });
+
+      // Opening a legal section stops the automatic navigation.
+      document.querySelectorAll(".legal-detail").forEach(function (item) {
+        item.addEventListener("toggle", function () {
+          if (item.open) {
+            window.clearInterval(countdown);
+            timer.textContent = "Auto redirect paused while viewing legal information";
+          }
+        });
+      });
+
+      countdown = window.setInterval(function () {
+        secondsLeft -= 1;
+
+        if (secondsLeft > 0) {
+          timer.textContent = "Telegram " + secondsLeft + " seconds లో open అవుతుంది";
+          return;
+        }
+
+        window.clearInterval(countdown);
+        timer.textContent = "Telegram లోకి తీసుకెళ్తోంది…";
+        // No event fires for the automatic redirect.
+        window.location.assign(telegramUrl);
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
